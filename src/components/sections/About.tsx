@@ -108,25 +108,7 @@ export function About() {
 
   const hasLanguages = config.languages && config.languages.length > 0;
 
-  const stats =
-    config.stats.length > 0
-      ? config.stats.slice(0, 4)
-      : [
-          { label: 'Years Experience', value: 5, prefix: '', suffix: '+' },
-          { label: 'Projects Shipped', value: 20, prefix: '', suffix: '+' },
-          {
-            label: 'Technologies',
-            value: config.skills.reduce((acc, s) => acc + s.items.length, 0),
-            prefix: '',
-            suffix: '+',
-          },
-          {
-            label: 'Cups of Coffee',
-            value: '∞' as unknown as number,
-            prefix: '',
-            suffix: '',
-          },
-        ];
+    const stats = config.stats.slice(0, 4);
 
   return (
     <section
