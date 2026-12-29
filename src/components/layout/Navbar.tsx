@@ -19,17 +19,17 @@ interface NavbarProps {
 }
 
 const SECTION_LABELS: Record<string, string> = {
-  about: 'About',
-  stats: 'Stats',
-  skills: 'Skills',
-  languages: 'Languages',
-  experience: 'Experience',
-  projects: 'Projects',
-  education: 'Education',
-  certifications: 'Certifications',
-  publications: 'Publications',
-  testimonials: 'Testimonials',
-  contact: 'Contact',
+  about: 'Tentang',
+  stats: 'Statistik',
+  skills: 'Keahlian',
+  languages: 'Bahasa',
+  experience: 'Pengalaman',
+  projects: 'Proyek',
+  education: 'Pendidikan',
+  certifications: 'Sertifikasi',
+  publications: 'Publikasi',
+  testimonials: 'Testimoni',
+  contact: 'Kontak',
 };
 
 const allNavLinks = config.sections
