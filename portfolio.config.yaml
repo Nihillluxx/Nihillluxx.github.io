@@ -18,6 +18,9 @@ resumeTheme:
   twoColumn: "indigo"
   classic: "emerald"
 contactFormEndpoint: ""
+contactHeading: "Hubungi Saya"
+contactTitle: "Mari bekerja\nsama."
+contactDescription: "Punya proyek atau lowongan? Silakan kirim pesan."
 
 sections:
   - { id: about,          show: true  }
