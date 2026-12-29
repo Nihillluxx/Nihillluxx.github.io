@@ -326,24 +326,8 @@ export function Contact() {
             className="border-border/60 w-full border-t pt-8 text-center"
           >
             <p className="text-muted-foreground font-mono text-xs tracking-wide">
-              Built with{' '}
-              <a
-                href="https://github.com/git-vitae/git-vitae.github.io"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary underline-offset-2 hover:underline"
-              >
-                GitVitae
-              </a>{' '}
-              &mdash; fork and make it yours.
-            </p>
-            <button
-              onClick={() => setChangelogOpen(true)}
-              className="text-muted-foreground/60 hover:text-primary no-print mt-2 inline-flex items-center gap-1.5 text-[11px] transition-colors"
-            >
-              <Sparkles size={10} />
-              What's new in v1.3
-            </button>
+  © 2026 Muhamad Andikha Saputra
+</p>
           </motion.div>
 
           <ChangelogModal
