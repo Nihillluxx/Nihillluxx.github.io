@@ -138,9 +138,9 @@ export function About() {
               viewport={{ once: true, margin: '-80px' }}
               className="section-heading text-foreground mb-6 text-4xl leading-tight md:text-5xl"
             >
-              The person behind
+              Sosok di balik
               <br />
-              <em className="font-light not-italic">the keyboard.</em>
+              <em className="font-light not-italic">keyboard.</em>
             </motion.h2>
             <motion.div
               variants={fadeUp}
