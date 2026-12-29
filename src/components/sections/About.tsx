@@ -140,7 +140,7 @@ export function About() {
             >
               Sosok di balik
               <br />
-              <em className="font-light not-italic">keyboard.</em>
+              <em className="font-light not-italic">keyboard</em>
             </motion.h2>
             <motion.div
               variants={fadeUp}
