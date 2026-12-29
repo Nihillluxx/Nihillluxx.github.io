@@ -10,7 +10,7 @@ phone: ""
 location: "Jakarta, Indonesia"
 avatarUrl: ""          # kosong = tampil inisial
 
-openToWork: true
+openToWork: false
 
 defaultTheme: "system"
 colorPreset: "indigo"
