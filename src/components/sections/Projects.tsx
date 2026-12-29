@@ -20,7 +20,7 @@ export function Projects() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Work
+          Karya
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -30,7 +30,7 @@ export function Projects() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-14 text-4xl md:text-5xl"
         >
-          Featured Projects
+          Proyek Unggulan
         </motion.h2>
 
         {/* Featured — large cards */}

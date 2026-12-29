@@ -38,13 +38,13 @@ export function OpenToWorkBanner({
           </span>
 
           <span className="text-[11px] font-semibold tracking-widest uppercase">
-            Open to opportunities
+            Terbuka untuk peluang
           </span>
 
           <span className="text-primary-foreground/50 hidden sm:inline">·</span>
 
           <span className="text-primary-foreground/75 hidden text-[11px] sm:inline">
-            Available for full-time roles &amp; freelance projects
+            Siap untuk kerja penuh waktu &amp; proyek lepas
           </span>
 
           <a
@@ -52,7 +52,7 @@ export function OpenToWorkBanner({
             className="bg-primary-foreground/15 hover:bg-primary-foreground/25 border-primary-foreground/20 ml-1 flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-semibold tracking-widest whitespace-nowrap uppercase transition-colors"
           >
             <Mail size={11} />
-            Get in touch
+            Hubungi saya
           </a>
 
           <button

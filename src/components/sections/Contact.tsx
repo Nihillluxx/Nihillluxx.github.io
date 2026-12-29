@@ -124,7 +124,7 @@ export function Contact() {
                   htmlFor="contact-name"
                   className="text-muted-foreground text-xs font-medium tracking-wide"
                 >
-                  Your name
+                  Nama Anda
                 </label>
                 <input
                   id="contact-name"
@@ -132,7 +132,7 @@ export function Contact() {
                   required
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="Your Name"
+                  placeholder="Nama Anda"
                   className="border-border bg-background text-foreground placeholder:text-muted-foreground focus:ring-primary/40 focus:border-primary/40 w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:ring-1 focus:outline-none"
                 />
               </div>
@@ -141,7 +141,7 @@ export function Contact() {
                   htmlFor="contact-email"
                   className="text-muted-foreground text-xs font-medium tracking-wide"
                 >
-                  Your email
+                  Email Anda
                 </label>
                 <input
                   id="contact-email"
@@ -159,7 +159,7 @@ export function Contact() {
                 htmlFor="contact-message"
                 className="text-muted-foreground text-xs font-medium tracking-wide"
               >
-                Message
+                Pesan
               </label>
               <textarea
                 id="contact-message"
@@ -167,7 +167,7 @@ export function Contact() {
                 rows={5}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tell me about your project or opportunity…"
+                placeholder="Ceritakan proyek atau peluang Anda…"
                 className="border-border bg-background text-foreground placeholder:text-muted-foreground focus:ring-primary/40 focus:border-primary/40 w-full resize-none rounded-xl border px-4 py-3 text-sm transition-colors focus:ring-1 focus:outline-none"
               />
             </div>
@@ -194,8 +194,8 @@ export function Contact() {
               {status === 'sending'
                 ? 'Sending…'
                 : hasEndpoint
-                  ? 'Send message'
-                  : 'Open in email app'}
+                  ? 'Kirim pesan'
+                  : 'Buka di aplikasi email'}
             </button>
             {!hasEndpoint && (
               <p className="text-muted-foreground text-center text-xs">
@@ -204,7 +204,7 @@ export function Contact() {
                   href={`mailto:${config.email}`}
                   className="text-primary underline-offset-2 hover:underline"
                 >
-                  Or email directly →
+                  Atau kirim email langsung →
                 </a>
               </p>
             )}
@@ -302,7 +302,7 @@ export function Contact() {
               data-testid="button-share-resume-footer"
             >
               <Share2 size={14} />
-              Share Portfolio
+              Bagikan Portfolio
             </button>
           </motion.div>
 

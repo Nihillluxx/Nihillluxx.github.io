@@ -108,7 +108,7 @@ export function About() {
 
   const hasLanguages = config.languages && config.languages.length > 0;
 
-    const stats = config.stats.slice(0, 4);
+  const stats = config.stats.slice(0, 4);
 
   return (
     <section
@@ -128,7 +128,7 @@ export function About() {
               viewport={{ once: true, margin: '-80px' }}
               className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
             >
-              About Me
+              Tentang Saya
             </motion.p>
             <motion.h2
               variants={fadeUp}
@@ -140,7 +140,7 @@ export function About() {
             >
               Sosok di balik
               <br />
-              <em className="font-light not-italic">keyboard</em>
+              <em className="font-light not-italic">layar.</em>
             </motion.h2>
             <motion.div
               variants={fadeUp}
@@ -192,7 +192,7 @@ export function About() {
               >
                 <div className="text-muted-foreground mb-3 flex items-center gap-1.5 font-mono text-xs font-medium tracking-widest uppercase">
                   <Globe size={12} />
-                  Languages
+                  Bahasa
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {config.languages.map((lang) => (
@@ -203,7 +203,7 @@ export function About() {
                       {lang.name}
                       <span className="font-normal opacity-60">·</span>
                       <span className="font-normal opacity-75">
-                        {lang.level}
+                        {lang.level === 'Native' ? 'Bahasa ibu' : lang.level}
                       </span>
                     </span>
                   ))}
