@@ -12,7 +12,7 @@ const LEVEL_DOTS: Record<string, number> = {
 };
 
 const LEVEL_LABEL: Record<string, string> = {
-  native: 'Bahasa ibu',
+  native: 'Bahasa asli',
   fluent: 'Fasih',
   conversational: 'Percakapan',
   basic: 'Dasar',
