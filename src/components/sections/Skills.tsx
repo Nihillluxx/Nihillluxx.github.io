@@ -16,7 +16,7 @@ export function Skills() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Perangkat
+          Kemampuan
         </motion.p>
         <motion.h2
           variants={fadeUp}
