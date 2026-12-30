@@ -3,7 +3,7 @@ import { Router, Route, Switch } from 'wouter';
 import { useHashLocation } from 'wouter/use-hash-location';
 import { MotionConfig } from 'framer-motion';
 import { PortfolioPage } from '@/pages/portfolio';
-import { CustomCursor } from '@/components/CustomCursor';
+
 import { SmoothScrollProvider } from '@/components/SmoothScroll';
 import { SimpleChat } from './components/SimpleChat';
 import { OpenToWorkBanner } from '@/components/OpenToWorkBanner';
@@ -48,7 +48,7 @@ function PortfolioWithChrome({
 
   return (
     <SmoothScrollProvider>
-      <CustomCursor />
+     
       <DemoBanner onDismiss={() => setDemoBannerVisible(false)} />
       <OpenToWorkBanner
         onDismiss={() => setOpenToWorkVisible(false)}
@@ -126,7 +126,7 @@ function App() {
 
             {/* Resume page — always accessible */}
             <Route path="/resume">
-              <CustomCursor />
+             
               <ResumePage theme={theme} onToggleTheme={toggleTheme} />
             </Route>
 
